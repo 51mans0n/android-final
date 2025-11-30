@@ -1,4 +1,7 @@
-package com.example.weatherapp.domain.usecase
+package com.example.weatherapp.domain.useCase
+
+import com.example.weatherapp.domain.Repository
+import javax.inject.Inject
 
 class AddToListUseCase @Inject constructor(
     private val repository: Repository
